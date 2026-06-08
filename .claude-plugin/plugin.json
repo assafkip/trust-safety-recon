@@ -1,0 +1,11 @@
+{
+  "name": "trust-safety-recon",
+  "version": "1.0.0",
+  "description": "Threat-intelligence abuse assessment for AI products. Maps the abuse surface scoped to what the product actually does, scores readiness across six dimensions, ranks the gaps, and gives a 30-day plan. Refuses to invent threats that do not apply.",
+  "author": {
+    "name": "Assaf Kipnis",
+    "email": "assaf@askconsulting.io"
+  },
+  "license": "MIT",
+  "keywords": ["trust-and-safety", "ai-safety", "abuse", "content-moderation", "fraud", "founder-tools"]
+}
